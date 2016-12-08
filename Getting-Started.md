@@ -11,6 +11,7 @@ Then open a command prompt (on Windows: Windows Key + R, on Mac: CMD + Space, ty
 
 ## Using
 
-First things first, open the Launcher.java file (in the launcher/ package). To run it, press the Play button (in Eclipse at least). You should get a little block you can move around and can collide with the blue. The yellow thing is a coin, if you get it, it should float off into space.
+First things first, open the Launcher.java file (in the launcher/ package). To run it, press the Play button (in Eclipse at least). You should get a little block you can move around and can collide with the blue. The yellow thing is a coin, if you get it, it should go away.
 
-Now close the demo. That was what we're going to be working from. First, let's go over how the Framework works. First, you have the Launcher class. The only point of this is to make an instance of the TileGame class and start it up. Then, the TileGame class controls the rendering and update of the game's **states**. A state is a current situation the game could be in that has a different rendering and updating. For instance, you might have a state called Playing (which we do), or a state called Paused (which we do
+### States
+Now close the demo. That was what we're going to be working from. First, let's go over how the Framework works. First, you have the Launcher class. The only point of this is to make an instance of the TileGame class and start it up. Then, the TileGame class controls the rendering and update of the game's **states**. A state is a current situation the game could be in that has a different rendering and updating. For instance, you might have a state called Playing (which we do), or a state called Paused (which we don't). And then, in the Playing state, you might have your player render, and process his collisions, and so on. And then in your Paused you'd have it render text saying "Paused". That's how states work.
