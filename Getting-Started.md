@@ -2,7 +2,7 @@
 
 ***
 
-frog is easy to use in my opinion, but I haven't really used any other game frameworks so I can't really compare and contrast.
+frog is easy to use in my opinion, but I haven't really used any other game frameworks so I can't really compare and contrast. This tutorial assumes a decent knowledge of Java and AWT.
 
 ## Downloading
 
@@ -15,3 +15,10 @@ First things first, open the Launcher.java file (in the launcher/ package). To r
 
 ### States
 Now close the demo. That was what we're going to be working from. First, let's go over how the Framework works. First, you have the Launcher class. The only point of this is to make an instance of the TileGame class and start it up. Then, the TileGame class controls the rendering and update of the game's **states**. A state is a current situation the game could be in that has a different rendering and updating. For instance, you might have a state called Playing (which we do), or a state called Paused (which we don't). And then, in the Playing state, you might have your player render, and process his collisions, and so on. And then in your Paused you'd have it render text saying "Paused". That's how states work.
+
+### `TheoreticalFigure` class
+A TheoreticalFigure in the game is a component of your game. (Player, Coin, Wall). All TheoreticalFigure has these variables:
+    x: The x position of the Figure
+    y: The y position of the Figure
+    width: The width of the Figure
+    height: The height of the Figure
