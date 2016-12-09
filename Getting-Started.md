@@ -18,7 +18,16 @@ Now close the demo. That was what we're going to be working from. First, let's g
 
 ### `TheoreticalFigure` class
 A TheoreticalFigure in the game is a component of your game. (Player, Coin, Wall). All TheoreticalFigure has these variables:
+
     x: The x position of the Figure
     y: The y position of the Figure
     width: The width of the Figure
     height: The height of the Figure
+    destroyed: If you've destroyed the object or not
+    radius: The radius of the Figure if it has a ColliderType of CIRCLE (unimplemented)
+
+And then the Figure has these methods:
+
+    render(Graphics2D, Color): Render the object as a solid colored rectangle at its x and y and with its width and height.
+    render(Graphics2D, Image): Render the object as the specified image at its x and y and with its width and height.
+    destroy(): Makes the object unrenderable and uncollidable.
